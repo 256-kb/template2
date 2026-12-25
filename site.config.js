@@ -49,7 +49,7 @@ window.SITE_CONFIG = {
     ctaPrincipal: "Appeler maintenant",
     ctaSecondaire: "Voir nos prestations",
     image: "images/hero.jpg",
-    imageAlt: "Chaufferie domestique neuve avec chaudière murale et tuyauterie cuivre soudée",
+    imageAlt: "Artisan plombier réalisant une brasure forte au chalumeau sur un tube en cuivre maintenu dans un étau d'atelier",
     chiffresCles: [
       { valeur: "30–45 min", label: "en urgence secteur Vertou" },
       { valeur: "4,9 / 5", label: "sur 72 avis Google" },
@@ -118,20 +118,23 @@ window.SITE_CONFIG = {
     items: [
       {
         image: "images/real-1.jpg",
-        titre: "Douche à l'italienne & paroi vitrée",
+        alt: "Salle de bain rénovée avec douche à l'italienne vitrée, carrelage mural gris et meuble vasque en bois",
+        titre: "Salle de bain & douche à l'italienne",
         lieu: "Vertou (44120)",
         categorie: "Salle de bain",
-        description: "Création d'un receveur carrelé avec caniveau linéaire, mitigeur thermostatique inox brossé et évacuation reprise."
+        description: "Rénovation complète avec paroi vitrée, douche grand format carrelée en pierre grise et meuble vasque suspendu en bois."
       },
       {
         image: "images/real-2.jpg",
+        alt: "Unité extérieure de pompe à chaleur air-eau Vaillant installée au sol sur plots anti-vibratiles contre un mur de maison",
         titre: "Pompe à chaleur air-eau extérieure",
         lieu: "Rezé (44400)",
         categorie: "Chauffage RGE",
-        description: "Installation sur dalle béton avec plots anti-vibratiles, liaisons calorifugées propres et raccordement tableau."
+        description: "Pose d'une pompe à chaleur air-eau Vaillant sur socle et plots anti-vibratiles, avec raccordement hydraulique et électrique soigné."
       }
     ]
   },
+  creditsPhotos: "Photos libres de droits : brasure cuivre © Le plombier du désert (CC BY-SA 4.0, Wikimedia Commons), pompe à chaleur Vaillant (CC0, Southend-on-Sea Borough Council, Wikimedia Commons), salle de bain via Pexels.",
   avisGoogle: {
     note: "4,9",
     nombre: 72,
